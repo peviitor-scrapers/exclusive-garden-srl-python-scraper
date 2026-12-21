@@ -7,9 +7,9 @@
 | CIF | 14380759 |
 | Brand | Exclusive Garden |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-20 |
+| LastScraped | 2026-12-21 |
 
-## Jobs (4)
+## Jobs (3)
 
 ### ÎNGRIJITOR SPATII VERZI
 
@@ -17,12 +17,6 @@
 - **Location**: POROSCHIA
 - **Work Mode**: on-site
 - **Tags**: agricultura-zootehnie, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, gimnazial-scoala-generala, fara-experienta-0-ani
-- **Status**: scraped
-
-### Ingrijitor Spatii Verzi
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/ingrijitor-spatii-verzi-in-alexandria-1733394.html](https://www.jobrapid.ro/locuri-de-munca/ingrijitor-spatii-verzi-in-alexandria-1733394.html)
-- **Location**: Alexandria
 - **Status**: scraped
 
 ### ÎNGRIJITOR SPATII VERZI
@@ -38,4 +32,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-20T11:19:11Z_
+_Generated at 2026-12-21T13:42:37Z_
