@@ -7,7 +7,7 @@
 | CIF | 14380759 |
 | Brand | Exclusive Garden |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-24 |
+| LastScraped | 2026-12-25 |
 
 ## Jobs (3)
 
@@ -32,4 +32,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-24T12:54:52Z_
+_Generated at 2026-12-25T12:46:03Z_
