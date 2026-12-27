@@ -7,9 +7,9 @@
 | CIF | 14380759 |
 | Brand | Exclusive Garden |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-26 |
+| LastScraped | 2026-12-27 |
 
-## Jobs (2)
+## Jobs (3)
 
 ### ÎNGRIJITOR SPATII VERZI
 
@@ -25,5 +25,11 @@
 - **Location**: POROSCHIA
 - **Status**: scraped
 
+### Îngrijitor spatii verzi
+
+- **URL**: [https://jobica.ro/job/ingrijitor-spatii-poroschia-anofm-3448505](https://jobica.ro/job/ingrijitor-spatii-poroschia-anofm-3448505)
+- **Location**: Poroschia
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-26T12:02:57Z_
+_Generated at 2026-12-27T12:16:59Z_
